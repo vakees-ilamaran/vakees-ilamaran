@@ -3,7 +3,7 @@
 
 ---
 
-### 🔥 Roasting myself
+### 🙋 About myself
 
 - I went from **"automate everything"** to **"please, agent, just read the instructions."**
 - Ex-DevOps / Cloud / SRE. I used to fix production. Now I write prompts and *hope* production fixes itself.
@@ -13,7 +13,7 @@
 - My architecture diagrams have so many arrows they qualify as abstract art.
 - My most-used skill this year: adding *"Do NOT make anything up"* to a prompt. In caps. Twice.
 
-### 🤖 Roasting AI agents
+### 🤖 About my agents
 
 - They have the confidence of a senior engineer and the memory of a goldfish. 🐟
 - Ask for one bug fix, get 47 changed files and a new framework.
