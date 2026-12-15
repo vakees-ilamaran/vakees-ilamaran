@@ -6,7 +6,7 @@
 ### 🙋 About myself
 
 - I went from **"automate everything"** to **"please, agent, just read the instructions."**
-- Ex-DevOps / Cloud / SRE. I used to fix production. Now I write prompts and *hope* production fixes itself.
+- Ex-DevOps / Cloud / SRE. I used to keep servers alive. Now I keep agents from getting *too* creative in production.
 - My job title has "Architect" in it, but my main tool is still typing *"no, not like that"*.
 - I've said **"please"** and **"thank you"** to an LLM more times than to actual humans this week.
 - I write documentation nobody reads. Agents do read it... and then hallucinate a better version.
@@ -21,7 +21,7 @@
 - They never sleep, never complain, and never, ever read the whole file.
 - Give them a tool and they'll use it. Give them ten tools and they'll call the wrong one in a loop.
 - Temperature 0 means deterministic, right? **Right?**
-- They call it "autonomous". I call it "unsupervised with API keys".
+- They call it "autonomous". I call it "needs least-privilege access and a very good audit log".
 
 ### 🗣️ Actual standup with my agents
 
@@ -42,7 +42,7 @@ while True:
     add_guardrail()
     agent.run()                   # now refuses to do anything
     remove_guardrail()
-    blame("the model")            # never the architect, obviously
+    write_eval()                  # trust, but verify
 ```
 
 ### 📊 Stats nobody asked for
@@ -52,9 +52,9 @@ while True:
 | ☕ Coffee consumed | `float("inf")` |
 | 🧾 Tokens burned | Enough to heat a small village |
 | 🎯 Agents that did exactly what I asked | `None` |
-| 😅 Times I said "it worked in the demo" | `len(projects)` |
+| 🛡️ Guardrails added this week | Yes |
 
-### 🛠️ Tools I pretend to have mastered
+### 🛠️ Tools of the trade
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="azure" width="40" height="40"/>
@@ -68,6 +68,6 @@ while True:
 
 ---
 
-> *"It worked in the demo."*: me, every sprint.
+> *"It worked in the demo."*: every AI agent, before meeting real users.
 >
 > *"As an AI, I can't be held responsible for that."*: my agents, after every incident.
